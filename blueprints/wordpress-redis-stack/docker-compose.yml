@@ -1,6 +1,6 @@
 services:
   nginx:
-    image: ghcr.io/itsmereal/dokploy-wp-nginx:latest@sha256:157eabe9c5c21ba8eab5d055e9ddfa414c7959b4541a7dda6ccd9a58ba9e70d3
+    image: ghcr.io/itsmereal/dokploy-wp-nginx:latest@sha256:13e0253dcaa979766421deca716d139c31d98118a31fe7005ca0d547cdda679e
     ports:
       - "80"
     environment:
