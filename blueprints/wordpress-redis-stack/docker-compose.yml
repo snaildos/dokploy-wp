@@ -103,7 +103,7 @@ services:
       - internal
 
   phpmyadmin:
-    image: ghcr.io/itsmereal/dokploy-wp-phpmyadmin:security-20261021@sha256:697e758e78ca999968dde6a96a49a51aa957fb29db6c9fc65a8a44eb1fa8d788
+    image: ghcr.io/itsmereal/dokploy-wp-phpmyadmin:security-20261021@sha256:f90e5c1ad877be38fb4ea3a7140d4efe8404b8b9c51403e2e17164ac6be31940
     environment:
       - PMA_HOST=db
       - PMA_PORT=3306
