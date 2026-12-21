@@ -93,7 +93,7 @@ services:
     restart: unless-stopped
 
   plugin-installer:
-    image: ghcr.io/itsmereal/dokploy-wp-plugin-installer:latest@sha256:f3ce1051565d193b46cd25ea81de695fba1f518e4c2443118c96006ca9c1c24b
+    image: ghcr.io/itsmereal/dokploy-wp-plugin-installer:latest@sha256:817a1b4feeb9bea350cebf87ef23c388f0b8b350a018c9ae5a69380e4fa7d03c
     volumes:
       - wordpress_data:/var/www/html
     depends_on:
