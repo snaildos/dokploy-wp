@@ -1,4 +1,4 @@
-FROM wordpress:php8.3-fpm@sha256:0ce653645d27301bbcb4ef4c08330096be5b88a5db5ca9f347431b0168fba452
+FROM wordpress:php8.3-fpm@sha256:ac9f7f5b84758ce643e229e1ba76e736c36d8d91bfc52b3aa5600133494102f7
 
 COPY php-security/ensure-patched-php.sh /usr/local/bin/ensure-patched-php
 RUN chmod +x /usr/local/bin/ensure-patched-php \
